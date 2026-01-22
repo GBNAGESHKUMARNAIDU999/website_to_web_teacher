@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You, Shruti Banavannavar Mam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #0B0F1A;
+            --primary: #6C63FF;
+            --secondary: #00E5FF;
+            --text-primary: #EAEAF0;
+            --text-muted: #A1A1B3;
+            --glass: rgba(255,255,255,0.06);
+            --border: rgba(255,255,255,0.12);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(108, 99, 255, 0.1), transparent 70%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--primary));
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 1.2s ease-out 0.3s both, heroGradient 3s ease infinite;
+        }
+
+        @keyframes heroGradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            color: var(--text-muted);
+            font-weight: 300;
+            animation: fadeInUp 1.2s ease-out 0.6s both, colorPulse 4s ease-in-out infinite;
+        }
+
+        @keyframes colorPulse {
+            0%, 100% { color: var(--text-muted); }
+            50% { color: var(--secondary); }
+        }
+
+        .jumbling-text {
+            margin: 3rem auto;
+            position: relative;
+            animation: fadeInUp 1.2s ease-out 0.9s both;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .word-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+            max-width: 800px;
+        }
+
+        .jumble-word {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0;
+            display: inline-block;
+            animation: wordJumble 0.8s ease-out forwards;
+        }
+
+        .jumble-word:nth-child(1) { animation-delay: 0.5s; }
+        .jumble-word:nth-child(2) { animation-delay: 0.7s; }
+        .jumble-word:nth-child(3) { animation-delay: 0.9s; }
+        .jumble-word:nth-child(4) { animation-delay: 1.1s; }
+        .jumble-word:nth-child(5) { animation-delay: 1.3s; }
+        .jumble-word:nth-child(6) { animation-delay: 1.5s; }
+        .jumble-word:nth-child(7) { animation-delay: 1.7s; }
+
+        @keyframes wordJumble {
+            0% {
+                opacity: 0;
+                transform: translateY(-100px) translateX(var(--jump-x, 0)) rotate(var(--jump-rotate, 0deg)) scale(0.5);
+            }
+            60% {
+                transform: translateY(20px) translateX(0) rotate(0) scale(1.1);
+            }
+            80% {
+                transform: translateY(-10px) translateX(0) rotate(0) scale(0.95);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) translateX(0) rotate(0) scale(1);
+            }
+        }
+
+        .jumble-word.settled {
+            animation: wordFloat 3s ease-in-out infinite;
+        }
+
+        @keyframes wordFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Section Styling */
+        section {
+            padding: 6rem 0;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            text-align: center;
+            margin-bottom: 3rem;
+            opacity: 0;
+            transform: translateY(30px) scale(0.8);
+            transition: all 1s ease-out;
+            background: linear-gradient(135deg, var(--text-primary), var(--primary), var(--secondary), var(--text-primary));
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-title.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            animation: gradientShift 4s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Glass Cards */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.4s ease-out;
+            opacity: 0;
+            transform: translateY(30px) scale(0.9);
+        }
+
+        .glass-card.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .glass-card:hover {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(108, 99, 255, 0.2);
+            border-color: var(--primary);
+        }
+
+        .glass-card h3 {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover h3 {
+            transform: scale(1.1);
+            filter: brightness(1.3);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .about-grid .glass-card p {
+            transition: color 0.3s ease;
+        }
+
+        .about-grid .glass-card:hover p {
+            color: var(--text-primary);
+        }
+
+        /* Topic Cards */
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .topic-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease-out;
+            opacity: 0;
+            transform: translateY(30px) scale(0.9) rotateX(10deg);
+            perspective: 1000px;
+        }
+
+        .topic-card.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1) rotateX(0);
+        }
+
+        .topic-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            opacity: 0;
+            transition: opacity 0.4s ease-out;
+        }
+
+        .topic-card::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s ease;
+        }
+
+        .topic-card:hover::after {
+            left: 100%;
+        }
+
+        .topic-card:hover::before {
+            opacity: 0.15;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-12px) scale(1.05) rotateY(5deg);
+            box-shadow: 0 25px 50px rgba(108, 99, 255, 0.4);
+            border-color: var(--secondary);
+        }
+
+        .topic-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+            background: linear-gradient(135deg, var(--text-primary), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transition: all 0.3s ease;
+        }
+
+        .topic-card:hover h3 {
+            transform: scale(1.1);
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .topic-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Image Story Section */
+        .image-story {
+            background: linear-gradient(180deg, var(--bg) 0%, rgba(108, 99, 255, 0.05) 100%);
+        }
+
+        .image-reveal {
+            max-width: 600px;
+            margin: 4rem auto;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease-out;
+        }
+
+        .image-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .image-box {
+            width: 100%;
+            height: 400px;
+            background: var(--glass);
+            border: 2px solid var(--border);
+            border-radius: 16px;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            filter: blur(20px);
+            transition: filter 3s ease-out, transform 3s ease-out, box-shadow 3s ease-out;
+        }
+
+        .image-box.clear {
+            filter: blur(0);
+            transform: scale(1.05);
+            box-shadow: 0 30px 60px rgba(108, 99, 255, 0.4);
+            border-color: var(--primary);
+        }
+
+        .image-placeholder {
+            width: 80%;
+            height: 80%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 12px;
+            opacity: 0.3;
+            animation: placeholderPulse 3s ease-in-out infinite;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .code-animation {
+            width: 90%;
+            height: 90%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .code-line {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: clamp(0.8rem, 1.5vw, 1rem);
+            color: var(--text-primary);
+            opacity: 0;
+            margin: 0.3rem 0;
+            animation: typeLine 0.5s ease-out forwards;
+            text-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+        }
+
+        .code-line:nth-child(1) { animation-delay: 0.5s; }
+        .code-line:nth-child(2) { animation-delay: 0.8s; }
+        .code-line:nth-child(3) { animation-delay: 1.1s; }
+        .code-line:nth-child(4) { animation-delay: 1.4s; }
+        .code-line:nth-child(5) { animation-delay: 1.7s; }
+        .code-line:nth-child(6) { animation-delay: 2s; }
+        .code-line:nth-child(7) { animation-delay: 2.3s; }
+
+        @keyframes typeLine {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+                filter: blur(5px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+                filter: blur(0);
+            }
+        }
+
+        .keyword { color: #FF6B9D; font-weight: 600; }
+        .string { color: #00E5FF; }
+        .function { color: #FFD700; }
+        .comment { color: var(--text-muted); font-style: italic; }
+
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+
+        .float-icon {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.3;
+            animation: floatAround 8s ease-in-out infinite;
+        }
+
+        .float-icon:nth-child(1) { 
+            top: 10%; 
+            left: 10%; 
+            animation-delay: 0s;
+        }
+        .float-icon:nth-child(2) { 
+            top: 20%; 
+            right: 15%; 
+            animation-delay: 1s;
+        }
+        .float-icon:nth-child(3) { 
+            bottom: 15%; 
+            left: 20%; 
+            animation-delay: 2s;
+        }
+        .float-icon:nth-child(4) { 
+            bottom: 20%; 
+            right: 10%; 
+            animation-delay: 3s;
+        }
+
+        @keyframes floatAround {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg); 
+                opacity: 0.3;
+            }
+            25% { 
+                transform: translateY(-20px) rotate(10deg); 
+                opacity: 0.5;
+            }
+            50% { 
+                transform: translateY(-40px) rotate(-10deg); 
+                opacity: 0.3;
+            }
+            75% { 
+                transform: translateY(-20px) rotate(5deg); 
+                opacity: 0.5;
+            }
+        }
+
+        .css-demo {
+            width: 90%;
+            height: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .animated-shape {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            border-radius: 20px;
+            animation: morphShape 4s ease-in-out infinite;
+            box-shadow: 0 20px 60px rgba(108, 99, 255, 0.6);
+            position: relative;
+        }
+
+        @keyframes morphShape {
+            0%, 100% { 
+                border-radius: 20px;
+                transform: rotate(0deg) scale(1);
+            }
+            25% { 
+                border-radius: 50%;
+                transform: rotate(90deg) scale(1.1);
+            }
+            50% { 
+                border-radius: 20px 50%;
+                transform: rotate(180deg) scale(0.9);
+            }
+            75% { 
+                border-radius: 50% 20px;
+                transform: rotate(270deg) scale(1.1);
+            }
+        }
+
+        .css-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--primary));
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 3s ease infinite;
+            text-align: center;
+        }
+
+        .gratitude-canvas {
+            width: 90%;
+            height: 90%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .letter-particle {
+            position: absolute;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            opacity: 0;
+            animation: letterJumble 3s ease-out forwards;
+        }
+
+        @keyframes letterJumble {
+            0% {
+                opacity: 0;
+                transform: translate(var(--start-x), var(--start-y)) rotate(var(--start-rotate)) scale(0);
+            }
+            50% {
+                opacity: 1;
+                transform: translate(calc(var(--start-x) * 0.3), calc(var(--start-y) * 0.3)) rotate(calc(var(--start-rotate) * 0.5)) scale(1.2);
+            }
+            100% {
+                opacity: 1;
+                transform: translate(var(--end-x), var(--end-y)) rotate(0deg) scale(1);
+            }
+        }
+
+        .letter-particle.settled {
+            animation: letterGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes letterGlow {
+            0%, 100% { 
+                color: var(--primary);
+                text-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+            }
+            50% { 
+                color: var(--secondary);
+                text-shadow: 0 0 20px rgba(0, 229, 255, 0.8);
+            }
+        }
+
+        /* T shape */
+        .letter-t-top { --end-x: 0px; --end-y: -60px; }
+        .letter-t-vertical { --end-x: 0px; }
+
+        /* Q shape */
+        .letter-q-circle { border-radius: 50%; }
+        .letter-q-tail { --end-x: 15px; --end-y: 15px; }
+
+        .thank-you-text {
+            position: absolute;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            text-align: center;
+            opacity: 0;
+            animation: textReveal 1s ease-out forwards;
+            animation-delay: 3.5s;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        @keyframes textReveal {
+            from {
+                opacity: 0;
+                transform: scale(0.5);
+                filter: blur(10px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+                filter: blur(0);
+            }
+        }
+
+        @keyframes placeholderPulse {
+            0%, 100% { 
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% { 
+                opacity: 0.5;
+                transform: scale(1.02);
+            }
+        }
+
+        .image-message {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+            opacity: 0;
+            transition: opacity 1.5s ease-out 2s, transform 1.5s ease-out 2s;
+            transform: scale(0.9);
+        }
+
+        .image-box.clear + .image-message {
+            opacity: 1;
+            transform: scale(1);
+            animation: messageGlow 4s ease-in-out infinite;
+        }
+
+        @keyframes messageGlow {
+            0%, 100% { 
+                color: var(--text-muted);
+                text-shadow: 0 0 0 transparent;
+            }
+            50% { 
+                color: var(--secondary);
+                text-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+            }
+        }
+
+        /* Thank You Message */
+        .thank-you {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 50%, rgba(0, 229, 255, 0.05), transparent 70%);
+        }
+
+        .thank-you-content {
+            max-width: 800px;
+            text-align: center;
+            padding: 3rem;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            opacity: 0;
+            transform: scale(0.85);
+            transition: all 1.2s ease-out;
+        }
+
+        .thank-you-content.visible {
+            opacity: 1;
+            transform: scale(1);
+            animation: breathe 4s ease-in-out infinite;
+        }
+
+        @keyframes breathe {
+            0%, 100% { box-shadow: 0 10px 40px rgba(108, 99, 255, 0.3); }
+            50% { box-shadow: 0 20px 60px rgba(0, 229, 255, 0.5); }
+        }
+
+        .thank-you-content p {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            line-height: 2;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            animation: textZoom 6s ease-in-out infinite;
+        }
+
+        @keyframes textZoom {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        .signature {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--primary));
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: signatureGlow 3s ease infinite;
+        }
+
+        @keyframes signatureGlow {
+            0%, 100% { 
+                background-position: 0% 50%;
+                filter: brightness(1);
+            }
+            50% { 
+                background-position: 100% 50%;
+                filter: brightness(1.3);
+            }
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-divider {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            margin: 0 auto 2rem;
+            animation: expandWidth 2s ease-out;
+        }
+
+        @keyframes expandWidth {
+            from { width: 0; }
+            to { width: 100px; }
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            section {
+                padding: 4rem 0;
+            }
+
+            .jumbling-text {
+                min-height: 150px;
+            }
+
+            .jumble-word {
+                font-size: clamp(1.2rem, 4vw, 1.8rem);
+            }
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Thank You, Shruti Banavannavar Mam</h1>
+            <p class="hero-subtitle">A mentor. A developer. A guide.</p>
+            
+            <div class="jumbling-text">
+                <div class="word-container">
+                    <span class="jumble-word" style="--jump-x: -50px; --jump-rotate: -45deg;">Thank</span>
+                    <span class="jumble-word" style="--jump-x: 70px; --jump-rotate: 60deg;">You</span>
+                    <span class="jumble-word" style="--jump-x: -80px; --jump-rotate: 30deg;">Shruti</span>
+                    <span class="jumble-word" style="--jump-x: 60px; --jump-rotate: -50deg;">Banavannavar</span>
+                    <span class="jumble-word" style="--jump-x: -40px; --jump-rotate: 40deg;">Mam</span>
+                    <span class="jumble-word" style="--jump-x: 90px; --jump-rotate: -30deg;">❤️</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">More Than a Teacher</h2>
+            <div class="about-grid">
+                <div class="glass-card">
+                    <h3>Professional Developer</h3>
+                    <p>You showed us that web development is not just about writing code, but about creating experiences that matter. Every line, every pixel, every interaction — crafted with purpose.</p>
+                </div>
+                <div class="glass-card">
+                    <h3>Patient Mentor</h3>
+                    <p>You turned confusion into clarity, mistakes into lessons, and challenges into growth. Your patience taught us that learning is a journey, not a race.</p>
+                </div>
+                <div class="glass-card">
+                    <h3>Inspiring Guide</h3>
+                    <p>You didn't just teach us HTML and CSS. You taught us to think like developers, to solve problems creatively, and to never stop learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HTML Topics -->
+    <section id="html-topics">
+        <div class="container">
+            <h2 class="section-title">HTML Foundations You Built</h2>
+            <div class="topics-grid">
+                <div class="topic-card">
+                    <h3>Semantic HTML</h3>
+                    <p>Structure with meaning, accessibility with purpose.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Headings & Text</h3>
+                    <p>Hierarchy that guides, typography that speaks.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Links & Navigation</h3>
+                    <p>Connections that flow, paths that make sense.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Images & Media</h3>
+                    <p>Visuals that enhance, content that engages.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Lists & Tables</h3>
+                    <p>Data organized, information structured.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Forms & Inputs</h3>
+                    <p>User interaction, meaningful feedback.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSS Topics -->
+    <section id="css-topics">
+        <div class="container">
+            <h2 class="section-title">CSS Magic You Unveiled</h2>
+            <div class="topics-grid">
+                <div class="topic-card">
+                    <h3>Box Model</h3>
+                    <p>The foundation of layout, spacing with intention.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Flexbox</h3>
+                    <p>Alignment perfected, layouts simplified.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Grid</h3>
+                    <p>Complex layouts, elegant solutions.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Positioning</h3>
+                    <p>Elements placed with precision and purpose.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Colors & Gradients</h3>
+                    <p>Palettes that speak, transitions that flow.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Animations</h3>
+                    <p>Motion with meaning, life in every pixel.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Transforms</h3>
+                    <p>Depth and dimension, interaction elevated.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Responsive Design</h3>
+                    <p>Experiences that adapt, design that scales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Story Section -->
+    <section class="image-story">
+        <div class="container">
+            <h2 class="section-title">Lessons That Came Together</h2>
+            
+            <div class="image-reveal">
+                <div class="image-box">
+                    <div class="image-placeholder">
+                        <div class="code-animation">
+                            <div class="floating-elements">
+                                <div class="float-icon">&lt;/&gt;</div>
+                                <div class="float-icon">{ }</div>
+                                <div class="float-icon">⚡</div>
+                                <div class="float-icon">✨</div>
+                            </div>
+                            <div class="code-line"><span class="keyword">const</span> teacher = <span class="string">"Shruti Banavannavar"</span>;</div>
+                            <div class="code-line"><span class="keyword">const</span> impact = <span class="string">"Life-Changing"</span>;</div>
+                            <div class="code-line"></div>
+                            <div class="code-line"><span class="function">teachWithPassion</span>() {</div>
+                            <div class="code-line">  <span class="keyword">return</span> <span class="string">"Inspiration + Knowledge"</span>;</div>
+                            <div class="code-line">}</div>
+                            <div class="code-line"><span class="comment">// Thank you for everything! 💙</span></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="image-message">Every concept you taught started as fragments — scattered, unclear — until you showed us how they connect.</p>
+            </div>
+
+            <div class="image-reveal">
+                <div class="image-box">
+                    <div class="image-placeholder">
+                        <div class="css-demo">
+                            <div class="animated-shape"></div>
+                            <div class="css-text">CSS Transforms<br>Animations<br>& Magic ✨</div>
+                        </div>
+                    </div>
+                </div>
+                <p class="image-message">Your guidance transformed blur into clarity, complexity into understanding, confusion into confidence.</p>
+            </div>
+
+            <div class="image-reveal">
+                <div class="image-box">
+                    <div class="image-placeholder">
+                        <div class="grid-demo">
+                            <div class="grid-item">H</div>
+                            <div class="grid-item">T</div>
+                            <div class="grid-item">M</div>
+                            <div class="grid-item">L</div>
+                            <div class="grid-item">❤️</div>
+                            <div class="grid-item">C</div>
+                            <div class="grid-item">S</div>
+                            <div class="grid-item">S</div>
+                            <div class="grid-item">3</div>
+                        </div>
+                    </div>
+                </div>
+                <p class="image-message">You taught us that great design is a perfect grid — every element in its place, every detail intentional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Message -->
+    <section class="thank-you">
+        <div class="container">
+            <div class="thank-you-content">
+                <p>Every lesson you taught came together like these pieces — forming clarity, structure, and confidence.</p>
+                <p>Thank you, Shruti Banavannavar Mam, for teaching us how to build — not just websites, but strong foundations.</p>
+                <p class="signature">With gratitude and respect,<br>Your Students</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-divider"></div>
+        <p>Built with respect, effort, and gratitude.</p>
+    </footer>
+
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.section-title, .glass-card, .topic-card, .image-reveal, .thank-you-content').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Image blur to clear effect
+        const imageBoxes = document.querySelectorAll('.image-box');
+        const imageObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('clear');
+                    }, 500);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        imageBoxes.forEach(box => imageObserver.observe(box));
+
+        // Stagger topic card animations
+        const topicCards = document.querySelectorAll('.topic-card');
+        const cardObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, idx) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, idx * 80);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        // Add floating animation to settled words
+        setTimeout(() => {
+            document.querySelectorAll('.jumble-word').forEach(word => {
+                word.classList.add('settled');
+            });
+        }, 3000);
+    </script>
+</body>
+</html>
